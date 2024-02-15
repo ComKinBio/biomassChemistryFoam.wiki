@@ -20,7 +20,8 @@ Using the new template, we can derive new parcel and cloud class. At the same ti
 
 `PyrolysisModel` and `CharOxidizationModel` are the variation of `DevolatilisationModel` and `SurfaceReactionModel`. The reason why we can not just add a new child class by the run-time-selection mechanism is that the parent template class of this two model restricted the access by their pure void function, for example,  
 ```
-virtual scalar calculate(  
+virtual scalar calculate
+(  
      const scalar dt,  
      ...  
      scalarField& dMassSRCarrier  
