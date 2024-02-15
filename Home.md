@@ -6,6 +6,8 @@ A new library for the thermally thick paticle model has been added. The new libr
 
 ## New cloud template
 
+There are two reasons why we need a new cloud template. The first is that we need to add two submodel classes. In the new cloud template we will define two `autoPtr`, `pyrolysisModel_` and `charOxidizationModel_`, as references to the cloud sub-models. The second is that we need to initialize some of the parcel properties, so function `setParcelThermoProperties` need to be extended. 
+
 ## New parcel template
 
 ## New drived class
