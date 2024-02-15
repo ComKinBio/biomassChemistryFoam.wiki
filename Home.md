@@ -19,11 +19,13 @@ Using the new template, we can derive new parcel and cloud class. At the same ti
 ## New submodels
 
 `PyrolysisModel` and `CharOxidizationModel` are the variation of `DevolatilisationModel` and `SurfaceReactionModel`. The reason why we can not just add a new child class by the run-time-selection mechanism is that the parent template class of this two model restricted the access by their pure void function, for example,  
-```virtual scalar calculate(  
+```
+virtual scalar calculate(  
      const scalar dt,  
      ...  
      scalarField& dMassSRCarrier  
-) const = 0;```  
+) const = 0;
+```  
 
 So we have to define a new class if we want to pass more variables into the calculate function. If the passed variable are not temparory restored varibles, another way to avoid define a new class is to search the variables through the cloud ptr, for example,
 
