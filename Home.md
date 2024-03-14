@@ -35,3 +35,24 @@ So we have to define a new class if we want to pass more variables into the calc
 
 
 # How to set up a case
+
+
+```  
+constantProperties
+{
+    ...
+    Srinkalpha      0.10; // add
+    Srinkbeta       0.39; // add
+    Srinkgamma      0.95;// add
+    ...
+```  
+
+```  
+subModels
+{
+    ...
+    pyrolysisModel DiBlasiPyrolysis; //add
+
+    charOxidizationModel COxidationKineticDiffusionLimitedRateWithAshSteam; //add
+    ...
+```  
