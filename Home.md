@@ -36,7 +36,7 @@ So we have to define a new class if we want to pass more variables into the calc
 
 # How to set up a case
 
-Besides the general settings for a `coalChemstryFoam` case, most additional settings are in the file[bioCloudProperties](case/singleParticle/constant/bioCloudProperties).
+Besides the general settings for a `coalChemstryFoam` case, most additional settings are in the file [bioCloudProperties](case/singleParticle/constant/bioCloudProperties).
 
 New parameters are defined, for example, the shrinkage factors. The physical meanings of the parameters are quite straight forward, and can be easily found in the new parcel and cloud template.
 
